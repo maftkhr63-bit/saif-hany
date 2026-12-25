@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at top, #30230d 0%, transparent 45%),
+        linear-gradient(135deg, #050505, #15120b, #050505);
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.hero {
+    padding: 65px 20px;
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-frame {
+    width: 175px;
+    height: 175px;
+    padding: 5px;
+    border: 3px solid #d4af37;
+    border-radius: 50%;
+    box-shadow: 0 0 30px #b8860b;
+    margin-bottom: 25px;
+}
+
+.profile-frame img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+h1 {
+    color: #e6c36a;
+    font-size: 38px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px #b8860b;
+}
+
+h2 {
+    color: #e6c36a;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: #ccc;
+    margin: 20px 0;
+    line-height: 2;
+}
+
+.main-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #f3d47a, #a77a18);
+    color: #080808;
+    padding: 13px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.section {
+    background: rgba(20, 20, 20, 0.85);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 18px;
+    padding: 30px 20px;
+    margin: 25px 15px;
+    box-shadow: 0 0 20px rgba(184, 134, 11, 0.08);
+}
+
+.section p {
+    color: #ddd;
+    line-height: 2;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.tags span {
+    border: 1px solid #c9a447;
+    color: #e6c36a;
+    padding: 10px 17px;
+    border-radius: 25px;
+}
+
+details {
+    background: #111;
+    border: 1px solid #705a30;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 12px 0;
+    text-align: right;
+}
+
+summary {
+    color: #e6c36a;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+details p {
+    margin-top: 12px;
+    color: #ddd;
+    line-height: 2;
+}
+
+footer {
+    background: #050505;
+    border-top: 1px solid #a77a18;
+    padding: 30px 15px;
+    color: #aaa;
+    line-height: 2;
+}
+
+footer h2 {
+    color: #e6c36a;
+}
+
